@@ -7,7 +7,7 @@ import ObjectiveC
 final class WebViewController: UIViewController {
 
     private let homeURL = URL(
-        string: "https://keducation.site/index.php?source=ios&app_version=1.0.0"
+        string: "https://keducation.site/index.php?source=ios&app_version=1.1"
     )!
 
     private let trustedHosts: Set<String> = [
@@ -58,7 +58,7 @@ final class WebViewController: UIViewController {
         configuration.websiteDataStore = .default()
         configuration.allowsInlineMediaPlayback = true
         configuration.mediaTypesRequiringUserActionForPlayback = []
-        configuration.applicationNameForUserAgent = "KEducationiOS/1.0.0"
+        configuration.applicationNameForUserAgent = "KEducationiOS/1.1"
         configuration.preferences.javaScriptCanOpenWindowsAutomatically = false
 
         webView = WKWebView(
